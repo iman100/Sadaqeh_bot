@@ -47,11 +47,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
         f"🌹 سلام {user.first_name}!\n\n"
         f"به ربات خیریه مهر یزدان خوش اومدی.\n\n"
-                f"   برای عضویت در خانواده مهر یزدان یکی از یادآوری های زیر را انتخاب کنیدد \n\n"
-    f"   سپاسگزار همراهی و مسئولیت‌پذیری شما 🌱 \n\n"
-
-             
-        
+                f"   برای عضویت در خانواده مهر یزدان یکی از یادآوری های زیر را انتخاب کنیدد \n"
         f"لطفاً نوع یادآوری رو انتخاب کن:",
         reply_markup=InlineKeyboardMarkup([
             [InlineKeyboardButton("📅 هر ماه", callback_data="freq_monthly")],
