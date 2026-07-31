@@ -46,7 +46,15 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     
     await update.message.reply_text(
         f"🌹 سلام {user.first_name}!\n\n"
-        f"به ربات یادآوری صدقه خوش اومدی.\n\n"
+        f"به ربات خیریه مهر یزدان خوش اومدی.\n\n"
+                f"   برای عضویت در خانواده مهر یزدان دکمه شروع رو بزنید \n\n"
+         f" در همین مسیر و با نیت انجام تعهدات قبلی، یادآوری پرداخت تعهدی به اطلاع شما می‌رسد: \n\n"
+                f"  شماره کارت (کپی راحت):
+6037 9988 0011 8522
+بنام: موسسه خیریه نسیم شادی بخش مهر یزدان  \n\n"
+
+                
+        
         f"لطفاً نوع یادآوری رو انتخاب کن:",
         reply_markup=InlineKeyboardMarkup([
             [InlineKeyboardButton("📅 هر ماه", callback_data="freq_monthly")],
@@ -64,7 +72,7 @@ async def freq_chosen(update: Update, context: ContextTypes.DEFAULT_TYPE):
     
     await query.edit_message_text(
         "✅ ثبت شد!\n\n"
-        "حالا یه عدد بین **۱ تا ۳۰** وارد کن "
+        "حالا یه عدد بین ۱ تا ۳۰ وارد کن "
         "که بگه چندم ماه بهت یادآوری بدم:"
     )
     return CHOOSE_DAY
