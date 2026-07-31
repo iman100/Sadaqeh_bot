@@ -47,8 +47,8 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
         f"🌹 سلام {user.first_name}!\n\n"
         f"به ربات خیریه مهر یزدان خوش اومدی.\n\n"
-                f"   برای عضویت در خانواده مهر یزدان دکمه شروع رو بزنید \n\n"
-  
+                f"   برای عضویت در خانواده مهر یزدان یکی از یادآوری های زیر را انتخاب کنیدد \n\n"
+    f"   سپاسگزار همراهی و مسئولیت‌پذیری شما 🌱 \n\n"
 
              
         
@@ -100,6 +100,10 @@ async def day_chosen(update: Update, context: ContextTypes.DEFAULT_TYPE):
         f"🔔 روز یادآوری: {day}\n"
         f"⏰ ساعت: ۱۹:۰۰\n\n"
         f"ان‌شاءالله خدا قبول کنه 🤲",
+        f"سپاسگزار از همراهی و مسئولیت‌پذیری شما 🌱",
+
+
+        
         reply_markup=main_keyboard()
     )
     
