@@ -1,7 +1,7 @@
 import sqlite3
 from datetime import datetime
 
-DB_NAME = "sadaqah.db"
+DB_NAME = "/data/sadaqah.db"
 
 def init_db():
     conn = sqlite3.connect(DB_NAME)
